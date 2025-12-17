@@ -1,0 +1,21 @@
+area,property_type,size_sqft,price_aed,bedrooms,transaction_date
+Downtown Dubai,Apartment,850,1800000,1,2023-01-15
+Downtown Dubai,Apartment,1200,2600000,2,2023-03-20
+Dubai Marina,Apartment,900,1500000,1,2023-02-10
+Dubai Marina,Apartment,1400,2400000,2,2023-05-18
+Palm Jumeirah,Villa,3500,9500000,4,2023-04-12
+Palm Jumeirah,Apartment,1800,4200000,3,2023-06-22
+Jumeirah,Villa,3000,7800000,4,2023-01-30
+Jumeirah,Townhouse,2200,4500000,3,2023-07-14
+Business Bay,Apartment,800,1300000,1,2023-02-25
+Business Bay,Apartment,1100,1900000,2,2023-04-19
+Deira,Apartment,700,850000,1,2023-03-05
+Deira,Apartment,950,1200000,2,2023-06-09
+Al Barsha,Apartment,1000,1400000,2,2023-01-12
+Al Barsha,Townhouse,2000,3200000,3,2023-05-02
+JVC,Apartment,750,950000,1,2023-02-18
+JVC,Apartment,1050,1350000,2,2023-06-28
+Arabian Ranches,Villa,4000,8800000,5,2023-03-30
+Arabian Ranches,Townhouse,2500,5200000,4,2023-07-20
+Dubai Hills,Villa,3600,8200000,4,2023-04-08
+Dubai Hills,Apartment,1300,2100000,2,2023-06-15
